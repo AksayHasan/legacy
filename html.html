@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Legacy Bar - Hookah Menu Flyer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #0a0a0a;
+            color: #ffffff;
+        }
+        .logo-font {
+            font-family: 'Orbitron', sans-serif;
+            letter-spacing: 0.1em;
+        }
+        .flyer-side {
+            width: 100%;
+            max-width: 500px;
+            aspect-ratio: 1 / 1.414;
+            background: #000000;
+            position: relative;
+            overflow: hidden;
+            border: 2px solid #1a1a1a;
+            box-shadow: 0 30px 60px -12px rgba(0, 0, 0, 0.8);
+            display: flex;
+            flex-direction: column;
+        }
+        .gold-text {
+            color: #c5a059;
+        }
+        .gold-bg {
+            background-color: #c5a059;
+        }
+        .divider {
+            height: 3px;
+            background: #c5a059;
+            width: 60px;
+            margin: 0.5rem auto;
+        }
+        .main-img-container {
+            width: 100%;
+            max-height: 100%; /* Още малко намалена височина за сметка на по-голямото лого */
+            overflow: hidden;
+            margin: 0.25rem 0;
+            background: #111;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .flavor-tag {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 8px;
+            font-weight: 700;
+            text-transform: uppercase;
+            white-space: nowrap;
+        }
+        
+        .logo-img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain; /* Запазва пропорциите, но запълва максимално пространството */
+        }
+    </style>
+</head>
+<body class="p-8 flex flex-col items-center space-y-12 bg-neutral-900">
+
+    <!-- ЛИЦЕВА СТРАНА -->
+    <div class="flyer-side p-8 text-center bg-black">
+        
+        <!-- Секция с Лого (Максимално увеличена) -->
+        <div class="z-10 mt-1 mb-1 flex flex-col items-center">
+            <p class="uppercase tracking-[0.4em] text-[9px] font-black mb-1 gold-text">Welcome to</p>
+            <div class="logo-wrapper">
+                <!-- Използваме директно предоставената снимка 4.jfif -->
+                <img src="4.jfif" 
+                     alt="[Лого на The Legacy Bar]">
+            </div>
+        </div>
+
+        <!-- Основна снимка (Балансирана) -->
+        <div class="z-10 main-img-container relative group">
+            <img src="image2.png" 
+                 alt="[Снимка на наргилета]" 
+                 class="w-full h-full object-cover shadow-inner">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent pointer-events-none"></div>
+        </div>
+
+        <!-- Долна секция -->
+        <div class="z-10 w-full px-4 mt-auto mb-4">
+            <div class="divider"></div>
+            <h2 class="text-3xl font-black uppercase tracking-tighter mb-1 italic">HOOKAH MENU</h2>
+            <p class="text-[10px] font-bold opacity-80 uppercase tracking-[0.3em] gold-text">Premium Smoking Experience</p>
+        </div>
+
+        <div class="z-10 text-[12px] font-black tracking-widest bg-white/5 py-2 px-6 rounded-full border border-white/10 mb-2">
+            Варна | ул. Цар Асен №24
+        </div>
+    </div>
+
+    <!-- ГРЪБ -->
+    <div class="flyer-side p-6 bg-black">
+        <div class="z-10 mb-4 flex items-center justify-between border-b-2 border-white/10 pb-3">
+            <div class="text-left flex items-center gap-3">
+                <div class="h-12 flex items-center">
+                    <!-- Логото присъства и тук за консистенция -->
+                    <img src="4.jfif" 
+                         alt="Лого" class="h-full w-auto">
+                </div>
+            </div>
+            <h2 class="text-lg font-black uppercase italic gold-text">Selection</h2>
+        </div>
+
+        <div class="z-10 flex-grow flex flex-col justify-between">
+            
+            <!-- Секция Blonde Hookah -->
+            <div class="relative group">
+                <div class="absolute -left-3 top-0 bottom-0 w-1 gold-bg"></div>
+                <div class="flex justify-between items-center mb-1">
+                    <h3 class="text-xl font-black uppercase italic tracking-tighter">Blonde Hookah</h3>
+                    <div class="bg-[#c5a059] text-black px-2 py-0.5 text-lg font-black italic rounded-sm shadow-lg">15 €</div>
+                </div>
+                <p class="text-[9px] font-bold text-gray-400 mb-2 uppercase tracking-tighter">Премиум светла селекция / Балансиран вкус</p>
+                
+                <div class="flex flex-wrap gap-1">
+                    <span class="flavor-tag">African Queen</span>
+                    <span class="flavor-tag">African King</span>
+                    <span class="flavor-tag">Bonnie & Clyde</span>
+                    <span class="flavor-tag">Unknown</span>
+                    <span class="flavor-tag">Lucifero</span>
+                    <span class="flavor-tag">54</span>
+                    <span class="flavor-tag">Ice Bomb</span>
+                    <span class="flavor-tag">Booster</span>
+                    <span class="flavor-tag">Bono</span>
+                    <span class="flavor-tag">Bloody Punch</span>
+                    <span class="flavor-tag">Miss Joosy</span>
+                    <span class="flavor-tag">Quwie Punch</span>
+                    <span class="flavor-tag">Ice Kaktuz</span>
+                </div>
+            </div>
+
+            <!-- Средна снимка (Детайл) -->
+        <div class="z-10 main-img-container relative group">
+                <img src="image.png" 
+                     alt="[Детайл от наргиле]" 
+                     class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-black/20"></div>
+            </div>
+
+            <!-- Секция Dark Hookah -->
+            <div class="relative group">
+                <div class="absolute -left-3 top-0 bottom-0 w-1 gold-bg"></div>
+                <div class="flex justify-between items-center mb-1">
+                    <h3 class="text-xl font-black uppercase italic tracking-tighter">Dark Hookah</h3>
+                    <div class="bg-[#c5a059] text-black px-2 py-0.5 text-lg font-black italic rounded-sm shadow-lg">17 €</div>
+                </div>
+                <p class="text-[9px] font-bold text-gray-400 mb-2 uppercase tracking-tighter">Силна селекция за ценители / Плътен дим</p>
+                
+                <div class="flex flex-wrap gap-1">
+                    <span class="flavor-tag gold-text">Super Nova</span>
+                    <span class="flavor-tag gold-text">Bananapapa</span>
+                    <span class="flavor-tag gold-text">Space J</span>
+                    <span class="flavor-tag gold-text">Lemon Blast</span>
+                    <span class="flavor-tag gold-text">Ice Granny</span>
+                    <span class="flavor-tag gold-text">Admiral Acbar</span>
+                    <span class="flavor-tag gold-text">Pear Jam</span>
+                    <span class="flavor-tag gold-text">Pineapple Rings</span>
+                    <span class="flavor-tag gold-text">Red J</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="z-10 mt-auto pt-4 text-center">
+            <div class="w-full h-[1px] bg-white/10 mb-4"></div>
+            <div class="grid grid-cols-3 gap-1 font-black text-[12px]">
+                <div class="flex flex-col items-center">
+                    <span class="opacity-40 mb-1 uppercase">Instagram</span>
+                    <span class="tracking-tighter">THE_LEGACYBAR</span>
+                </div>
+                <div class="flex flex-col items-center">
+                    <span class="opacity-40 mb-1 uppercase">Facebook</span>
+                    <span class="tracking-tighter">The Legacy Bar</span>
+                </div>
+                <div class="flex flex-col items-center">
+                    <span class="opacity-40 mb-1 gold-text uppercase">Reservations</span>
+                    <span class="tracking-tighter">089 9294514</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
